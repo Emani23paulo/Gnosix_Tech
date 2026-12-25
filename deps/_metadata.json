@@ -1,0 +1,52 @@
+{
+  "hash": "516650dd",
+  "configHash": "1262adef",
+  "lockfileHash": "dcb97d16",
+  "browserHash": "199dcaed",
+  "optimized": {
+    "react": {
+      "src": "../../react/index.js",
+      "file": "react.js",
+      "fileHash": "76e87d60",
+      "needsInterop": true
+    },
+    "react-dom": {
+      "src": "../../react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "81bd9b1c",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "67a6bd4e",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "81d38a41",
+      "needsInterop": true
+    },
+    "lucide-react": {
+      "src": "../../lucide-react/dist/esm/lucide-react.js",
+      "file": "lucide-react.js",
+      "fileHash": "dc4bb651",
+      "needsInterop": false
+    },
+    "react-dom/client": {
+      "src": "../../react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "95d83a62",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-NFII4E6V": {
+      "file": "chunk-NFII4E6V.js"
+    },
+    "chunk-6KR6EHOJ": {
+      "file": "chunk-6KR6EHOJ.js"
+    }
+  }
+}
